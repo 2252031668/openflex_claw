@@ -1,0 +1,10 @@
+work/
+outputs/
+
+openflex_all/openflex_ws/build/
+openflex_all/openflex_ws/install/
+openflex_all/openflex_ws/log/
+openflex_all/openflex_ws/openflex_sim.log
+
+.DS_Store
+*.swp

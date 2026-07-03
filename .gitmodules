@@ -1,0 +1,160 @@
+[submodule "openflex_all/openflex_drivers"]
+	path = openflex_all/openflex_drivers
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openflex_drivers.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_vr_apk"]
+	path = openflex_all/openflex_vr_apk
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openflex_vr_apk.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/OpenFleX"]
+	path = openflex_all/openflex_ws/src/OpenFleX
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/OpenFleX.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_EXO"]
+	path = openflex_all/openflex_ws/src/openflex_EXO
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openflex_EXO.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_armx/openarmx_description"]
+	path = openflex_all/openflex_ws/src/openflex_armx/openarmx_description
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openarmx_description.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_armx/openarmx_ros2"]
+	path = openflex_all/openflex_ws/src/openflex_armx/openarmx_ros2
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openarmx_ros2.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_armx/openarmx_teleop_vr"]
+	path = openflex_all/openflex_ws/src/openflex_armx/openarmx_teleop_vr
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openarmx_teleop_vr.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_armx/openarmx_tools"]
+	path = openflex_all/openflex_ws/src/openflex_armx/openarmx_tools
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openarmx_tools.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_chassis/base_model_interface_layer"]
+	path = openflex_all/openflex_ws/src/openflex_chassis/base_model_interface_layer
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/base_model_interface_layer.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_chassis/hardware_sensor_layer"]
+	path = openflex_all/openflex_ws/src/openflex_chassis/hardware_sensor_layer
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/hardware_sensor_layer.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_chassis/mapping_localization_layer"]
+	path = openflex_all/openflex_ws/src/openflex_chassis/mapping_localization_layer
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/mapping_localization_layer.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_chassis/motion_control_layer"]
+	path = openflex_all/openflex_ws/src/openflex_chassis/motion_control_layer
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/motion_control_layer.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_chassis/navigation_layer"]
+	path = openflex_all/openflex_ws/src/openflex_chassis/navigation_layer
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/navigation_layer.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_chassis/system_bringup_layer"]
+	path = openflex_all/openflex_ws/src/openflex_chassis/system_bringup_layer
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/system_bringup_layer.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_chassis/tools_common_layer"]
+	path = openflex_all/openflex_ws/src/openflex_chassis/tools_common_layer
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/tools_common_layer.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_head/openarmx_head_bringup"]
+	path = openflex_all/openflex_ws/src/openflex_head/openarmx_head_bringup
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openarmx_head_bringup.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_head/openarmx_head_description"]
+	path = openflex_all/openflex_ws/src/openflex_head/openarmx_head_description
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openarmx_head_description.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_head/openarmx_head_hardware"]
+	path = openflex_all/openflex_ws/src/openflex_head/openarmx_head_hardware
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openarmx_head_hardware.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_head/openarmx_head_teleop_vr_pico"]
+	path = openflex_all/openflex_ws/src/openflex_head/openarmx_head_teleop_vr_pico
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openarmx_head_teleop_vr_pico.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_head/openarmx_head_tools"]
+	path = openflex_all/openflex_ws/src/openflex_head/openarmx_head_tools
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openarmx_head_tools.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_head/openarmx_head_visio_h264"]
+	path = openflex_all/openflex_ws/src/openflex_head/openarmx_head_visio_h264
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openarmx_head_visio_h264.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_integrated/openarmx_integrated_bringup"]
+	path = openflex_all/openflex_ws/src/openflex_integrated/openarmx_integrated_bringup
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openarmx_integrated_bringup.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_integrated/openarmx_integrated_description"]
+	path = openflex_all/openflex_ws/src/openflex_integrated/openarmx_integrated_description
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openarmx_integrated_description.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_integrated/openflex_gui"]
+	path = openflex_all/openflex_ws/src/openflex_integrated/openflex_gui
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openflex_gui.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_integrated/openflex_manager"]
+	path = openflex_all/openflex_ws/src/openflex_integrated/openflex_manager
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openflex_manager.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_lift_slide/lift_slide_bringup"]
+	path = openflex_all/openflex_ws/src/openflex_lift_slide/lift_slide_bringup
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/lift_slide_bringup.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_lift_slide/lift_slide_description"]
+	path = openflex_all/openflex_ws/src/openflex_lift_slide/lift_slide_description
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/lift_slide_description.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_lift_slide/lift_slide_driver"]
+	path = openflex_all/openflex_ws/src/openflex_lift_slide/lift_slide_driver
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/lift_slide_driver.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_lift_slide/lift_slide_msgs"]
+	path = openflex_all/openflex_ws/src/openflex_lift_slide/lift_slide_msgs
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/lift_slide_msgs.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_lift_slide/lift_slide_panel"]
+	path = openflex_all/openflex_ws/src/openflex_lift_slide/lift_slide_panel
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/lift_slide_panel.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_vla"]
+	path = openflex_all/openflex_ws/src/openflex_vla
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openflex_vla.git
+	branch = v1.0_basic
+	update = checkout
+[submodule "openflex_all/openflex_ws/src/openflex_vr_bridge"]
+	path = openflex_all/openflex_ws/src/openflex_vr_bridge
+	url = https://github.com/OpenFleX-Wheeled-Humanoid/openflex_vr_bridge.git
+	branch = v1.0_basic
+	update = checkout
